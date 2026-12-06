@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нумизматика Шпицбергена — Каталог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <img src="images/arcticugol_logo.png" alt="Логотип Арктикуголь"
+                 width="60" class="header__logo-image">
+            <h1 class="header__logo-title">Монеты Шпицбергена</h1>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Главная</a>
+            <a href="history.html" class="nav__link">История</a>
+            <a href="catalog.html" class="nav__link nav__link--active">Каталог</a>
+            <a href="form.html" class="nav__link">Обратная связь</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="content">
+            <h2 class="content__title">Каталог монет и жетонов</h2>
+            <p class="content__text">
+                Ниже представлена сводная таблица выпусков денежных знаков
+                треста «Арктикуголь». Нажмите на изображение монеты,
+                чтобы открыть её полноразмерный вид на отдельной странице.
+            </p>
+
+            <div class="catalog-status">
+                <p class="catalog-status__message" id="coins-status" role="status" aria-live="polite">
+                    Загружаем данные каталога с сервера...
+                </p>
+                <p class="catalog-status__updated" id="coins-updated-at"></p>
+                <button type="button" class="btn catalog-status__retry" id="coins-retry" hidden>
+                    Повторить загрузку
+                </button>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="coin-table">
+                    <caption class="coin-table__caption">Сводная таблица выпусков</caption>
+                    <thead class="coin-table__head">
+                        <tr>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Фото</th>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Номинал</th>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Год</th>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Материал</th>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Гурт</th>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Вес</th>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Диаметр</th>
+                            <th scope="col" class="coin-table__cell coin-table__cell--center">Тираж</th>
+                        </tr>
+                    </thead>
+                    <tbody id="coins-table-body">
+                        <tr class="coin-table__row">
+                            <td class="coin-table__cell" colspan="8">Загрузка данных каталога...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026. Лабораторная работа №5. Web-программирование.</p>
+        <p class="footer__text">
+            <a href="https://ru.wikipedia.org/wiki/Шпицберген"
+               target="_blank" class="footer__link">Узнать больше о Шпицбергене</a>
+        </p>
+    </footer>
+    <script src="catalog.js" defer></script>
+</body>
+</html>

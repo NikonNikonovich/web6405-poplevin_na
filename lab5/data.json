@@ -1,0 +1,81 @@
+{
+    "/coins": {
+        "get": {
+            "data": [
+                {
+                    "id": 1,
+                    "image": "images/10kop_1946_Spitzbergen.jpg",
+                    "imageAlt": "10 копеек 1946 года",
+                    "nominal": "10 копеек",
+                    "year": "1946",
+                    "material": "Алюминиевая бронза",
+                    "edge": "Ребристый",
+                    "weight": "3,1 г",
+                    "diameter": "22,3 мм",
+                    "mintage": "50 000 шт.",
+                    "detailsLink": "full.html#coin1"
+                },
+                {
+                    "id": 2,
+                    "image": "images/15kop_1946_Spitzbergen.jpg",
+                    "imageAlt": "15 копеек 1946 года",
+                    "nominal": "15 копеек",
+                    "year": "1946",
+                    "material": "Алюминиевая бронза",
+                    "edge": "Ребристый",
+                    "weight": "4,8 г",
+                    "diameter": "25,3 мм",
+                    "mintage": "33 300 шт.",
+                    "detailsLink": "full.html#coin2"
+                },
+                {
+                    "id": 3,
+                    "image": "images/20kop_1946_Spitzbergen.jpg",
+                    "imageAlt": "20 копеек 1946 года",
+                    "nominal": "20 копеек",
+                    "year": "1946",
+                    "material": "Мельхиор",
+                    "edge": "Ребристый",
+                    "weight": "2,7 г",
+                    "diameter": "19,56 мм",
+                    "mintage": "25 000 шт.",
+                    "detailsLink": "full.html#coin3"
+                },
+                {
+                    "id": 4,
+                    "image": "images/50kop_A_1946_Spitzbergen.jpg",
+                    "imageAlt": "50 копеек 1946 года",
+                    "nominal": "50 копеек",
+                    "year": "1946",
+                    "material": "Мельхиор",
+                    "edge": "Ребристый",
+                    "weight": "3,6 г",
+                    "diameter": "21,84 мм",
+                    "mintage": "30 000 шт.",
+                    "detailsLink": "full.html#coin4"
+                },
+                {
+                    "id": 5,
+                    "image": "",
+                    "imageAlt": "Изображение отсутствует",
+                    "nominal": "10 рублей",
+                    "year": "1993",
+                    "material": "Сталь с мельхиоровым покрытием",
+                    "edge": "Гладкий",
+                    "weight": "2,9 г",
+                    "diameter": "20 мм",
+                    "mintage": "77 600 шт.",
+                    "detailsLink": ""
+                }
+            ]
+        }
+    },
+    "/contact": {
+        "post": {
+            "data": {
+                "success": true,
+                "message": "Заявка принята mock-сервером. Серверная обработка не выполняется."
+            }
+        }
+    }
+}
